@@ -1,0 +1,44 @@
+issue_type,order_id,source_row_number,field,original_value,action_taken,reason
+Duplicate order ID,ORD-0004,61,order_id,ORD-0004,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0013,138,order_id,ORD-0013,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0002,139,order_id,ORD-0002,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0001,189,order_id,ORD-0001,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0003,208,order_id,ORD-0003,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0007,229,order_id,ORD-0007,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0016,235,order_id,ORD-0016,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0024,241,order_id,ORD-0024,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0011,277,order_id,ORD-0011,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0012,315,order_id,ORD-0012,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0009,317,order_id,ORD-0009,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0008,329,order_id,ORD-0008,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0019,357,order_id,ORD-0019,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0018,384,order_id,ORD-0018,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0022,401,order_id,ORD-0022,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0021,402,order_id,ORD-0021,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0006,432,order_id,ORD-0006,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0025,453,order_id,ORD-0025,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0005,465,order_id,ORD-0005,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0014,467,order_id,ORD-0014,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0023,469,order_id,ORD-0023,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0010,472,order_id,ORD-0010,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0020,480,order_id,ORD-0020,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0015,503,order_id,ORD-0015,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Duplicate order ID,ORD-0017,525,order_id,ORD-0017,Removed extra duplicate row; first occurrence retained,Order ID already appeared earlier in the input; duplicate row was identical across all fields.
+Invalid date,ORD-0018,78,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0137,85,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0154,113,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0069,123,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0001,135,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0035,147,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0052,205,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0086,258,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0103,354,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Invalid date,ORD-0120,409,date,invalid-date,Excluded from cleaned CSV; retained in quality log,Date could not be parsed as a valid date. No replacement date was inferred.
+Missing unit price,ORD-0149,38,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0002,90,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0065,103,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0044,220,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0086,258,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0128,371,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0107,392,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.
+Missing unit price,ORD-0023,446,unit_price,,Excluded from cleaned CSV; retained in quality log,unit_price is missing. No price was estimated or invented.

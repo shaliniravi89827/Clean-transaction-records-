@@ -1,0 +1,10 @@
+metric,value
+Input rows,525
+Distinct duplicate order IDs,25
+Extra duplicate rows removed,25
+Invalid date rows (raw),12
+Unique orders with invalid date after deduplication,10
+Missing unit_price rows (raw),10
+Unique orders with missing unit_price after deduplication,8
+Clean output rows,483
+Quality log entries,43

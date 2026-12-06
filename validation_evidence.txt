@@ -1,0 +1,23 @@
+VALIDATION EVIDENCE — TASK 01
+Input: input/retail-sales-raw.csv
+Input rows: 525
+Input columns: 8
+
+T01 Duplicate order IDs
+Expected: repeated order IDs identified; one copy retained for identical duplicates.
+Observed: 25 duplicate IDs and 25 extra rows identified; cleaned output contains 0 duplicate IDs.
+Result: PASS
+
+T02 Missing unit_price
+Expected: missing prices identified; no price is invented; affected unique orders excluded.
+Observed: 10 missing-price rows in raw input; 8 unique orders after deduplication; cleaned output missing prices=0.
+Result: PASS
+
+T03 Invalid dates
+Expected: unparseable dates identified; no date is guessed; affected unique orders excluded.
+Observed: 12 invalid-date rows in raw input; 10 unique orders after deduplication; cleaned output invalid dates=0.
+Result: PASS
+
+Final output rows: 483
+Quality log entries: 43
+Note: ORD-0086 has both an invalid date and a missing unit price; issue counts overlap.
